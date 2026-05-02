@@ -56,7 +56,6 @@ notifications.forEach(n => {
   }
 });
 
-
 const result = heap.heap.sort((a, b) => b.priority - a.priority);
 
 console.log("\n Top Notifications:\n");
